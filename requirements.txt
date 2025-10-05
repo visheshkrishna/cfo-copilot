@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+pytest
+python-dateutil
+google-generativeai
+python-dotenv
